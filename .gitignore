@@ -1,0 +1,11 @@
+src/phpunit.xml.bak
+kubectl
+example/laravel/composer.lock
+example/laravel/.env.example
+example/laravel/.env
+example/laravel/.editorconfig
+example/laravel/.gitattributes
+src/composer.lock
+src/.phpunit.cache
+src/vendor/
+example/

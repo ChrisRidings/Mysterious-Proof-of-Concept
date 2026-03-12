@@ -1,0 +1,1 @@
+After a job interview, where I didn't want the job in the end, one of their issues stuck around in my brain. So I generated this proof of concept to satisfy my curiosity. It proves the concept but is missing a lot of things to make it production ready. I have no real need for it so probably won't develop it further. But I leave it here for you to work out what it is!
